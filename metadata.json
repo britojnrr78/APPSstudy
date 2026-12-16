@@ -1,0 +1,6 @@
+{
+  "name": "Ciclo Estudos",
+  "description": "Aplicação gamificada para gerenciar seu Ciclo de Estudos com roleta interativa, tópicos e revisão por questões.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

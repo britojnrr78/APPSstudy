@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Ciclo Estudos</string>
+    <string name="tab_current_cycle">Ciclo Atual</string>
+    <string name="tab_question_review">Revisão por Questões</string>
+    <string name="studying_now">ESTUDANDO AGORA</string>
+    <string name="new_subject">+ Nova Matéria</string>
+    <string name="open_topics">Abrir Tópicos</string>
+    <string name="clear_sample_data">Limpar Dados de Exemplo</string>
+    <string name="backup_menu">Backup e Dados</string>
+    <string name="export_json">Exportar Backup (JSON)</string>
+    <string name="import_json">Importar Backup (JSON)</string>
+    <string name="copy_json">Copiar JSON</string>
+    <string name="paste_json">Colar JSON</string>
+    <string name="complete_subject_cta">Concluir Matéria e Enviar para Revisão</string>
+    <string name="register_review">+ Registrar Revisão</string>
+    <string name="return_to_cycle">Retornar ao Ciclo</string>
+</resources>
